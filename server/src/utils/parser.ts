@@ -1,5 +1,5 @@
 import fs from 'fs';
-import csv, { Headers } from 'csv-parser';
+import csv from 'csv-parser';
 
 export interface CSVParsingResult {
   schema: string[];
