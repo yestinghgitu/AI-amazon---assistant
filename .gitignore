@@ -58,3 +58,6 @@ Thumbs.db
 
 # Cloned Repositories
 /amazon-ai-assistant-clone
+
+.vercel
+.env*.local

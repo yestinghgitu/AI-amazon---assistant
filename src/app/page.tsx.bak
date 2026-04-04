@@ -1,3 +1,0 @@
-export default function Page() {
-  return <h1>Diagnostic Page - If you see this, routing works!</h1>;
-}
